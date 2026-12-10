@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+.ruff_cache/
+models/
+checkpoints/
+dist/
+build/
+*.egg-info/
+
+# Human ratings may contain private text
+data/feedback.tsv
+
+# Large model files and directories
+embeddinggemma-2/
+gemma-3-270m-it/
+*.tsv
+backups/
+experiments/
+Ran/
